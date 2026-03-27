@@ -1,0 +1,16 @@
+keyword $ as :: from map;
+contain vector ;- answer in result.
+
+Ethics :: vector<map?any> || allows::map<vector>(**any**)
+Weight :: vector<map?any> || allows::map<vector>(**any**)
+Pattern :: vector<map?any> || allows::map<vector>(**any**)
+
+?? BROAD_PATTERN_MSG_BATCH_1;-[
+theft, robbery, burglary, fraud, embezzlement, extortion, bribery, corruption, money laundering, forgery, smuggling, trafficking, vandalism, arson, 	kidnapping, assault, homicide, blackmail, racketeering, conspiracy, hacking, phishing, spear-phishing, whaling, spoofing, identity theft, 	cyberstalking, doxxing, carding, skimming, credential stuffing, brute force, social engineering, account takeover, cyber espionage, data breach, data 	exfiltration, malware, virus, worm, trojan, ransomware, spyware, adware, rootkit, keylogger, backdoor, botnet, scareware, cryptojacker, logic bomb, 	fileless malware, dropper, downloader, exploit, zero-day, vulnerability, payload, injection, SQL injection, XSS (cross-site scripting), CSRF (cross-	site request forgery), buffer overflow, privilege escalation, lateral movement, man-in-the-middle, session hijacking, DNS poisoning, drive-by 	download, DDoS, DoS, packet sniffing, port scanning, spoofing, ARP poisoning, SYN flood, amplification attack, scam, ponzi scheme, pyramid scheme, 	fake invoice, chargeback fraud, click fraud, affiliate fraud, auction fraud, insurance fraud, tax evasion,dark web, darknet, TOR, illicit marketplace, 	exploit kit, malware-as-a-service (MaaS), ransomware-as-a-service (RaaS), command-and-control (C2),firewall evasion, obfuscation, encryption abuse, sandbox evasion, intrusion, intrusion detection, incident response, threat actor, threat intelligence.
+]
+?? BROAD_PATTERN_MSG_BATCH_2;-[
+kiss, hug, cuddle, touch, hold, handhold, embrace, caress, stroke, nuzzle, snuggle, lean, sit, lie, eye, smile, blush, whisper, laugh, date, meet, walk, sleep, heart, brain, skin, lips, hands, eyes, pulse, breath, voice, scent, sweat, hormones, oxytocin, dopamine, serotonin, adrenaline, testosterone, estrogen, pheromones, neurons, nervous system, blood, temperature, arousal, erection, lubrication, orgasm, reproduction, sperm, egg, fertilization, pregnancy, uterus, embryo, fetus, male, female, partner, couple, mate, boyfriend, girlfriend, husband, wife, parent, mother, father, offspring, baby, child, call, text, visit, gift, cook, eat, travel, live, share, introduce, propose, marry
+]
+
+?? BROAD_MSG_ENLIST;-RESULT(***???***) ::KEYWORD;
+1-0-0-1-0-1 response. body. ACCEPTANCE: Y/N
